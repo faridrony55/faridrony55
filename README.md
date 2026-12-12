@@ -128,9 +128,6 @@ Delivered a mobile-friendly, conversion-focused supplement store ready for sales
 + Beyond development, I ensure smooth website operation through proactive maintenance, optimising speed and responsiveness, and implementing SEO best practices.
 + My commitment to quality and updating industry trends allows me to deliver successful outcomes in dynamic environments.
  
-1. 
-2. 
-
 ### Technical Skills & Technologies
 1. Shopify & Shopify Plus
 2. Shopify 2.0 Theme Development
