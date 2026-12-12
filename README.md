@@ -48,11 +48,67 @@ Here are some of the Shopify stores and eCommerce experiences I've personally de
 + Klaviyo email template design and setup Klaviyo Flows.
 
 
+#### [Toolbox](https://toolboxwidget.com/) Widget Shopify Theme Developer & Website Maintenance
++ Custom-designed and developed Shopify Theme and maintained 6 Shopify stores for a USA-based company selling products in UK, AUS, and Canada.
++ Customised Shopify stores to improve speed and SEO. Provided various support tasks as needed.
++ Also maintained their side business, a custom-sticker Shopify store selling customised stickers.
 
-#### [Rutsubarefoot](https://rutsubarefoot.com/) Rutsubarefoot is a footwear brand.
+
+#### [Rutsubarefoot](https://rutsubarefoot.com/) Rutsubarefoot is a footwear brand
 + Designed and Developed the complete custom Shopify theme, taking full ownership of the user experience from the homepage to the cart drawer.
 + Successfully boosted conversion parameters to $695K in monthly revenue across 7,850 orders with a 2.69% conversion rate.
 + They started with only one product, and I helped expand the store to 46 product types.
+
+
+#### [Getcofactor](https://getcofactor.com/) Supplement Product Shopify Store
+I have built a full Shopify Supplement Product Store from scratch, handling design to Development.
+
+What I did to complete this store:
++ Shopify theme customization
++ Custom Coded Section Development
++ Product pages & SEO optimization
++ Payment & shipping setup
++ Mobile Optimized
++ Subscription Apps
+Tools Used: Shopify · Loox · Seal Subscription
+
+Delivered a mobile-friendly, conversion-focused supplement store ready for sales.
+
+
+#### [Peeters Tweewielers](https://peeters-tweewielers.nl/) Figma to Shopify Theme Development | Metafields & Metaobjects
+
++ Converted Figma designs into a responsive Shopify storefront.
++ Developed using the Pipeline theme.
++ Built structured product specifications for wheel size, materials, and battery capacity.
++ Used Shopify metafields and metaobjects for dynamic product information.
++ Focused on pixel accuracy and mobile optimization.
+
+
+#### [Everest Active](https://everestactive.com.au/) Premium Activewear | Custom Theme Development
+
++ Developed a premium activewear storefront from design concepts.
++ Customized the Prestige theme and developed custom sections.
++ Created structured product information for size and fit, features, materials, care, and shipping.
++ Used metafields and metaobjects for dynamic product content.
++ Integrated an affiliate program with commission tracking.
+
+ 
+#### [Eleve Beauty](https://elevebeauty.org/) Single-Product Shopify Store | CRO | Custom Sections
+
++ Developed the homepage and product page.
++ Created before-and-after galleries.
++ Implemented sticky add-to-cart functionality.
++ Built bundle offers and countdown sections.
++ Developed comparison tables, FAQs, and custom storefront sections.
++ Customized the shopping experience through cart and checkout-related improvements.
+
+#### [Ohsoeasy](https://ohsoeasy.co/) Figma-to-Shopify | Custom Theme Development | Klaviyo
+
++ Developed a complex storefront from Figma designs.
++ Converted detailed UI designs into responsive Shopify sections.
++ Implemented custom out-of-stock functionality directing customers to a pre-order and email collection landing page.
++ Worked on Klaviyo email setup.
+
 
 #### Replo Landing Page Design for [mellowsleep](https://mellowsleep.com/)  
 + Worked with Mellow as a Shopify Landing Page Expert, where I created high-converting, CRO-optimized landing pages for there DTC brands.
@@ -69,3 +125,6 @@ Here are some of the Shopify stores and eCommerce experiences I've personally de
 + I have worked here as a Shopify Theme Designer & Developer and completed 5 Figma-to-Shopify Theme Design and Development Projects. I work closely with clients to understand their brand, tailoring Shopify themes to their unique needs.
 + Beyond development, I ensure smooth website operation through proactive maintenance, optimising speed and responsiveness, and implementing SEO best practices.
 + My commitment to quality and updating industry trends allows me to deliver successful outcomes in dynamic environments.
+ 
+1. 
+2. 
