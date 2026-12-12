@@ -46,3 +46,26 @@ Here are some of the Shopify stores and eCommerce experiences I've personally de
 + Refined Shopify storefront layouts and interactions to improve engagement and support checkout completion. Worked on custom Shopify theme design and development based on business and conversion requirements.
 + Focused on creating scalable, maintainable, and performance-oriented Shopify solutions.
 + Klaviyo email template design and setup Klaviyo Flows.
+
+
+
+#### [Rutsubarefoot](https://rutsubarefoot.com/) Rutsubarefoot is a footwear brand.
++ Designed and Developed the complete custom Shopify theme, taking full ownership of the user experience from the homepage to the cart drawer.
++ Successfully boosted conversion parameters to $695K in monthly revenue across 7,850 orders with a 2.69% conversion rate.
++ They started with only one product, and I helped expand the store to 46 product types.
+
+#### Replo Landing Page Design for [mellowsleep](https://mellowsleep.com/)  
++ Worked with Mellow as a Shopify Landing Page Expert, where I created high-converting, CRO-optimized landing pages for there DTC brands.
++ Focused on building fast, mobile-first pages that aligned with paid ad campaigns and improved conversion rates using Replo Shopify page builder.
++ Ensured every page was performance-optimised, visually consistent, and ready for A/B testing. Collaborated closely with marketing teams to continuously improve results.
+
+#### Gempages Landing Page for  [Apeborn](https://apebornfitness.com//)   Fitness Brand 
++ Worked with Apeborn Fitness as a Shopify Landing Page Expert, focused solely on CRO-driven landing page design using GemPages.
++ Designed and optimized high-converting pages tailored for paid traffic, with the goal of increasing sales and improving user experience.
++ All pages were built with clear messaging, strategic layout, and performance in mind to boost overall store revenue.
+
+
+#### [FCTRY B.V.](https://www.fctry.nl/) Agency, Netherlands 
++ I have worked here as a Shopify Theme Designer & Developer and completed 5 Figma-to-Shopify Theme Design and Development Projects. I work closely with clients to understand their brand, tailoring Shopify themes to their unique needs.
++ Beyond development, I ensure smooth website operation through proactive maintenance, optimising speed and responsiveness, and implementing SEO best practices.
++ My commitment to quality and updating industry trends allows me to deliver successful outcomes in dynamic environments.
