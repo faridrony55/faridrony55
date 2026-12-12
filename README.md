@@ -25,32 +25,24 @@ I love using Liquid, JavaScript, HTML and CSS (amongst other tools) to overcome 
 ### 🏆 Professional Highlights
 
 💚 Certified & Verified Shopify Partner
-
 🚀 8+ Years of Shopify & eCommerce Experience
-
 🛍️ 300+ Shopify Development Projects
-
 📈 500+ CRO-Focused Landing Pages
-
 🎨 Multiple Figma-to-Shopify Theme Development Projects
-
 ⚡ Shopify Theme Development & Custom Liquid Programming
-
 📱 Mobile-First Storefront Development
-
 📊 Conversion Rate & Store Performance Optimization
-
 💌 Klaviyo Email Templates & Automated Flows
 
 
-## 💼 Featured Shopify Projects
+### 💼 Featured Shopify Projects
 Here are some of the Shopify stores and eCommerce experiences I've personally designed, developed, or customized.
 
 #### [TN Nursery](https://tnnursery.net/) is a million-dollar company in USA
-> Built this complete Shopify store using the Horizon theme.   
-> Developed and customised Shopify themes with a strong focus on conversion rate optimisation, user experience, responsiveness, and performance.
-> Built and refined Shopify storefront experiences using Liquid, HTML, CSS, JavaScript, and modern front-end development practices.
-> Optimised Shopify code and website assets to improve page speed and overall storefront performance. Improved mobile responsiveness and user experience across key customer journeys.
-> Refined Shopify storefront layouts and interactions to improve engagement and support checkout completion. Worked on custom Shopify theme design and development based on business and conversion requirements.
-> Focused on creating scalable, maintainable, and performance-oriented Shopify solutions.
-> Klaviyo email template design and setup Klaviyo Flows.
++ Built this complete Shopify store using the Horizon theme.   
++ Developed and customised Shopify themes with a strong focus on conversion rate optimisation, user experience, responsiveness, and performance.
++ Built and refined Shopify storefront experiences using Liquid, HTML, CSS, JavaScript, and modern front-end development practices.
++ Optimised Shopify code and website assets to improve page speed and overall storefront performance. Improved mobile responsiveness and user experience across key customer journeys.
++ Refined Shopify storefront layouts and interactions to improve engagement and support checkout completion. Worked on custom Shopify theme design and development based on business and conversion requirements.
++ Focused on creating scalable, maintainable, and performance-oriented Shopify solutions.
++ Klaviyo email template design and setup Klaviyo Flows.
