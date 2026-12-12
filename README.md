@@ -179,7 +179,7 @@ My development process focuses on building storefronts that work as well as they
 #### 🤝 How I Work
 As a self employed consultant I manage all aspects of my Shopify development work. I then liaise with both clients and other team members.
 
-##### Tools used include:
+#### Tools used include:
 Slack\
 Discord\
 Trello\
