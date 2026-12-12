@@ -32,8 +32,7 @@ I love using Liquid, JavaScript, HTML and CSS (amongst other tools) to overcome 
 💌 Klaviyo Email Templates & Automated Flows\
 
 
-### All Shopify Live Projects
-[Shopify Projects](https://shopifywithfaridrony.notion.site/All-The-Shopify-Complete-Projects-42eed5dfc08380969d4de335f3ab2f9a)
+### [All Shopify Live Projects](https://shopifywithfaridrony.notion.site/All-The-Shopify-Complete-Projects-42eed5dfc08380969d4de335f3ab2f9a)
 
 
 ### 💼 Featured Shopify Projects
