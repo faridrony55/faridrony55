@@ -19,7 +19,9 @@ Whilst many only utilise me to install and modify themes, I take control of mana
 
 I love using Liquid, JavaScript, HTML and CSS (amongst other tools) to overcome tricky issues relating to Shopify. For example, I can create bespoke Shopify themes from Figma designs. Further, I can design flexible Liquid code components which can then be used across multiple Shopify sites. I also re-engineer sites to further enhance them and design highly conversion effective landing pages. Always ensuring that my solutions are adaptable, easy to manage and fast running.
 
- 
+##### [My Resume](https://canva.link/v0mimxredy8haz4)
+
+
 ### 🏆 Professional Highlights
 💚 Certified & Verified Shopify Partner\
 🚀 8+ Years of Shopify & eCommerce Experience\
