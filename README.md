@@ -23,16 +23,15 @@ I love using Liquid, JavaScript, HTML and CSS (amongst other tools) to overcome 
 
  
 ### 🏆 Professional Highlights
-
-💚 Certified & Verified Shopify Partner
-🚀 8+ Years of Shopify & eCommerce Experience
-🛍️ 300+ Shopify Development Projects
-📈 500+ CRO-Focused Landing Pages
-🎨 Multiple Figma-to-Shopify Theme Development Projects
-⚡ Shopify Theme Development & Custom Liquid Programming
-📱 Mobile-First Storefront Development
-📊 Conversion Rate & Store Performance Optimization
-💌 Klaviyo Email Templates & Automated Flows
+💚 Certified & Verified Shopify Partner\
+🚀 8+ Years of Shopify & eCommerce Experience\
+🛍️ 300+ Shopify Development Projects\
+📈 500+ CRO-Focused Landing Pages\
+🎨 Multiple Figma-to-Shopify Theme Development Projects\
+⚡ Shopify Theme Development & Custom Liquid Programming\
+📱 Mobile-First Storefront Development\
+📊 Conversion Rate & Store Performance Optimization\
+💌 Klaviyo Email Templates & Automated Flows\
 
 
 ### 💼 Featured Shopify Projects
