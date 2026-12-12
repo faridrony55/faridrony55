@@ -128,3 +128,76 @@ Delivered a mobile-friendly, conversion-focused supplement store ready for sales
  
 1. 
 2. 
+
+### Technical Skills & Technologies
+1. Shopify & Shopify Plus
+2. Shopify 2.0 Theme Development
+3. Shopify Liquid
+4. Custom Liquid Sections & Blocks
+5. Shopify Theme Customization
+6. Shopify Metafields & Metaobjects
+7. Product Variants & Dynamic Product Data
+8. Cart Drawer & Ajax Cart Functionality
+9. Shopify App Integrations
+10. Shopify Store Migration
+11. Store Speed & Performance Optimization
+12. Figma-to-Shopify
+
+### Shopify Page Builders
+1. Replo
+2. GemPages
+3. PageFly
+4. Shogun
+5. Pagedeck 
+6. EComposer
+7. Instant AI Page Builder
+
+### eCommerce Marketing & Optimization
+1. Conversion Rate Optimization (CRO)
+2. Product Page Optimization
+3. Landing Page Optimization
+4. Mobile UX Optimization
+5. Store Performance Optimization
+6. SEO Fundamentals
+7. Klaviyo Email Templates
+8. Klaviyo Automated Flows
+
+
+### How I Approach Shopify Development
+My development process focuses on building storefronts that work as well as they look.
+
+1. Understand – research brand, products and clients along with business needs.
+2. Plan – design store, including home page, categories and product pages plus menus.
+3. Design – convert Figma designs to functional Shopify sites.
+4. Build – create bespoke sections (Liquid), content, options and basket features.
+5. Optimise – enhance site for both mobile and desktop devices and improve ease of use.
+6. Test – test (desktop & mobile) prior to going live.
+7. Deliver & assist – supply high quality code for easy client maintenance and continue to offer development assistance.
+
+ 
+
+#### 🤝 How I Work
+As a self employed consultant I manage all aspects of my Shopify development work. I then liaise with both clients and other team members.
+
+##### Tools used include:
+Slack\
+Discord\
+Trello\
+Monday.com\
+Asana\
+Clients favourite project management software\
+Git – for managing code\
+
+My strongest skills are Figma-to-Shopify design and development, Theme customisation, product listing, Shopify plus,  landing page design using pagebuilder tools  like Replo, GemPages, Shogun and PageFly,  store speed and conversion optimization. 
+
+As a full time freelancer, I work independently, communicate regularly through Slack, Discord, trello, monday and client preferrable tool, and Always  available in EST and European time zones.  
+ 
+ 
+
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=faridrony55&show_icons=true)  
+
+![GitHub streak stats](https://streak-stats.demolab.com/?user=faridrony55)  
+
+<!-- [![trophy](https://github-profile-trophy.vercel.app/?username=faridrony55)](https://github.com/ryo-ma/github-profile-trophy) -->
+
